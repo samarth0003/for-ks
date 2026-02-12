@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Khushbu ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --soft-pink: #ffe5ec;
+            --rose-pink: #ffb3c6;
+            --hot-pink: #ff6b9d;
+            --deep-pink: #c9184a;
+            --lavender: #e7c6ff;
+            --white: #ffffff;
+            --charcoal: #2d3142;
+        }
+
+        body {
+            font-family: 'Karla', sans-serif;
+            background: linear-gradient(135deg, #ffc2d1 0%, #ffb3c6 50%, #ffc9e0 100%);
+            color: var(--charcoal);
+            overflow-x: hidden;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(255, 192, 203, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255, 182, 193, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(255, 228, 236, 0.3) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Floating hearts background */
+        .hearts-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            opacity: 0.15;
+            animation: float 15s infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.15;
+            }
+            90% {
+                opacity: 0.15;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Header section */
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--hot-pink), var(--deep-pink));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: clamp(1rem, 3vw, 1.3rem);
+            color: var(--charcoal);
+            opacity: 0.8;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+
+        /* Cards section */
+        .cards {
+            display: grid;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(255, 107, 157, 0.15);
+            position: relative;
+            overflow: hidden;
+            animation: fadeInUp 1s ease-out backwards;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(255, 107, 157, 0.25);
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--hot-pink), var(--deep-pink));
+        }
+
+        .card:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        .card:nth-child(2) {
+            animation-delay: 0.4s;
+        }
+
+        .card:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+
+        .card:nth-child(4) {
+            animation-delay: 0.8s;
+        }
+
+        .card-emoji {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .card h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--charcoal);
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--charcoal);
+            opacity: 0.85;
+        }
+
+        /* Special message */
+        .special-message {
+            background: linear-gradient(135deg, var(--hot-pink), var(--deep-pink));
+            border-radius: 20px;
+            padding: 50px 40px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 20px 60px rgba(255, 107, 157, 0.3);
+            animation: fadeInUp 1s ease-out 1s backwards;
+            margin-bottom: 50px;
+        }
+
+        .special-message h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .special-message p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            opacity: 0.95;
+        }
+
+        /* Memories grid */
+        .memories {
+            margin-bottom: 50px;
+            animation: fadeInUp 1s ease-out 1.2s backwards;
+        }
+
+        .memories h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--charcoal);
+        }
+
+        .memory-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .memory-item {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .memory-item:hover {
+            transform: scale(1.05);
+        }
+
+        .memory-item span {
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .memory-item p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--charcoal);
+            opacity: 0.8;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            animation: fadeIn 1s ease-out 1.4s backwards;
+        }
+
+        .footer p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--deep-pink);
+            margin-bottom: 10px;
+        }
+
+        .footer .date {
+            font-size: 1rem;
+            opacity: 0.6;
+            font-family: 'Karla', sans-serif;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 15px;
+            }
+
+            .card {
+                padding: 30px 25px;
+            }
+
+            .special-message {
+                padding: 40px 25px;
+            }
+
+            .memory-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Interactive button */
+        .surprise-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 40px;
+            background: white;
+            color: var(--deep-pink);
+            border: 2px solid white;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .surprise-btn:hover {
+            background: transparent;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* Hidden surprise message */
+        .surprise-message {
+            display: none;
+            text-align: center;
+            padding: 40px;
+            background: white;
+            border-radius: 20px;
+            margin-top: 30px;
+            animation: fadeInUp 0.5s ease-out;
+        }
+
+        .surprise-message.show {
+            display: block;
+        }
+
+        .surprise-message h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--deep-pink);
+            margin-bottom: 20px;
+        }
+
+        .surprise-message p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: var(--charcoal);
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating hearts background -->
+    <div class="hearts-bg" id="hearts-bg"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Khushbu Shivlani</h1>
+            <p class="subtitle">Happy Valentine's Day! 🌸</p>
+        </div>
+
+        <!-- Cards -->
+        <div class="cards">
+            <div class="card">
+                <span class="card-emoji">🌟</span>
+                <h2>Your Incredible Understanding!</h2>
+                <p>You've always understood me in ways that feel rare and precious. You see me for who I really am, accept me completely, and that means the world to me. Your understanding and support have been incredible.</p>
+            </div>
+
+            <div class="card">
+                <span class="card-emoji">✨</span>
+                <h2>You taught me so much</h2>
+                <p>Youve been part of my so many firsts, everything from my first kiss to my first omlette, and I'm forever grateful.</p>
+            </div>
+
+            <div class="card">
+                <span class="card-emoji">🎯</span>
+                <h2>You Make Everything Better</h2>
+                <p>You have this incredible ability to turn ordinary moments into something special. Whether we're talking, laughing, or just hanging out, you make everything more meaningful. Your presence in my life has been such a blessing.</p>
+            </div>
+
+            <div class="card">
+                <span class="card-emoji">🚀</span>
+                <h2>Friends Hamesha</h2>
+                <p>You mean so much to me, Khushbu. I want you to stay in my life forever—hamesha. No matter where life takes us, I hope we'll always share this amazing bond. You're irreplaceable, and I'm so grateful for every moment we spend together.</p>
+            </div>
+        </div>
+
+        <!-- Special message -->
+        <div class="special-message">
+            <h2>You're Amazing, Khushbu</h2>
+            <p>I can't express enough how grateful I am for you. You've never judged me, you've always been there, and you make everything better just by being yourself. You understand me like no one else does, and you've been by my side through everything. You're not just someone special—you're irreplaceable, and I'm so lucky to have you as my friend. Thank you for being the incredible person you are!</p>
+            <button class="surprise-btn" onclick="showSurprise()">Click for a surprise! 🎁</button>
+        </div>
+
+        <!-- Hidden surprise -->
+        <div class="surprise-message" id="surprise">
+            <h3>Here's the thing... 💫</h3>
+            <p>I made this for you because you deserve to know how much you mean to me. You've understood me like no one else has, stood by me when I needed it most, and accepted me completely. I really, really like you, Khushbu, and I'm so grateful to have you in my life. Thank you for being you, for being my friend, and for everything.✨</p>
+        </div>
+
+        <!-- Memories -->
+        <div class="memories">
+            <h2>Little Things I Appreciate</h2>
+            <div class="memory-grid">
+                <div class="memory-item">
+                    <span>😊</span>
+                    <p>Your smile that lights up any room</p>
+                </div>
+                <div class="memory-item">
+                    <span>💬</span>
+                    <p>Our endless conversations about everything</p>
+                </div>
+                <div class="memory-item">
+                    <span>🎵</span>
+                    <p>The songs and moments we've shared</p>
+                </div>
+                <div class="memory-item">
+                    <span>🌈</span>
+                    <p>How you find joy in the smallest things</p>
+                </div>
+                <div class="memory-item">
+                    <span>🤝</span>
+                    <p>Always being by my side no matter what</p>
+                </div>
+                <div class="memory-item">
+                    <span>⭐</span>
+                    <p>The way you make everything an adventure</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>You're truly one of a kind ✨</p>
+            <p class="date">made with ❤️ by Samarth</p>
+        </div>
+    </div>
+
+    <script>
+        // Create floating hearts
+        function createHearts() {
+            const heartsContainer = document.getElementById('hearts-bg');
+            const heartSymbols = ['💕', '💖', '🌸', '✨', '💗', '🦋', '🌺', '💝'];
+            
+            for (let i = 0; i < 20; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                heart.textContent = heartSymbols[Math.floor(Math.random() * heartSymbols.length)];
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDelay = Math.random() * 15 + 's';
+                heart.style.animationDuration = (15 + Math.random() * 10) + 's';
+                heartsContainer.appendChild(heart);
+            }
+        }
+
+        // Show surprise message
+        function showSurprise() {
+            const surprise = document.getElementById('surprise');
+            surprise.classList.add('show');
+            
+            // Scroll to surprise
+            surprise.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        // Initialize
+        createHearts();
+    </script>
+</body>
+</html>
